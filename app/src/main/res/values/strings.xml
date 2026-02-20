@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Blue Ribbon Bus</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Blue Ribbon Bus</string>
+    <string name="nav_header_subtitle">info@blueribbonus.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_fleet">Fleet</string>
+    <string name="menu_services">Services</string>
+    <string name="menu_booking">Book Now</string>
+    <string name="menu_settings">Settings</string>
+
+    <string name="lorem_ipsum_title">Luxury Transportation Services</string>
+    <string name="lorem_ipsum">Welcome to Blue Ribbon Bus, your premier provider of luxury group transportation. Whether it\'s a corporate event, wedding, or airport transfer, we offer a safe, reliable, and premium experience.</string>
+    <string name="fab_content_description">Contact Us</string>
+    <string name="image_view_item_transform_content_description">Fleet Image</string>
+</resources>
